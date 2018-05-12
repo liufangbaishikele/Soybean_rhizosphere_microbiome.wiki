@@ -6,8 +6,10 @@
 ``for file in *; do echo $file; cd $file; mv * ../../raw_zip; cd ../; done``
 
 3. Prepare files needed for mothur pipeline
-   * strigolactone.file
+  * strigolactone.file
 
-   * silva reference
-   * RDP most recent dataset for taxonomy
+    ```
+    ```
+  * silva reference
+  * RDP most recent dataset for taxonomy
 
